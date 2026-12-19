@@ -1,0 +1,1 @@
+import{t as e}from"./prefetch.CLb44jyi.js";e();
