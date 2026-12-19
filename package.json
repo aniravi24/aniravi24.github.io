@@ -6,20 +6,19 @@
   "scripts": {
     "dev": "bun --bun astro dev",
     "build": "bun --bun astro build && bun --bun pagefind --site dist",
-    "preview": "bun --bun astro preview",
-    "check": "bun --bun astro sync && bun check",
-    "format": "bun fmt",
-    "format:check": "bun fmt --check"
+    "preview": "bun --bun astro preview"
   },
   "dependencies": {
-    "@astrojs/markdown-remark": "^7.3.4",
+    "@astrojs/markdown-satteri": "0.5.0",
     "@astrojs/rss": "4.0.20",
     "@astrojs/sitemap": "3.7.8",
-    "astro": "7.5.1",
+    "astro": "7.5.2",
     "astro-og-canvas": "0.13.3",
-    "canvaskit-wasm": "0.42.0"
+    "canvaskit-wasm": "0.42.0",
+    "satteri": "0.11.7"
   },
   "devDependencies": {
     "pagefind": "1.6.0"
-  }
+  },
+  "packageManager": "bun@1.5.0"
 }

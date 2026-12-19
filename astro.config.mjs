@@ -1,7 +1,7 @@
 import { defineConfig } from "astro/config";
+import { satteri } from "@astrojs/markdown-satteri";
 import sitemap from "@astrojs/sitemap";
-import { unified } from "@astrojs/markdown-remark";
-import { remarkReadingTime } from "./src/lib/remark-reading-time.mjs";
+import { readingTime } from "./src/lib/reading-time.ts";
 
 // https://astro.build/config
 export default defineConfig({
@@ -12,7 +12,7 @@ export default defineConfig({
     defaultStrategy: "viewport",
   },
   markdown: {
-    processor: unified({ remarkPlugins: [remarkReadingTime] }),
+    processor: satteri({ mdastPlugins: [readingTime] }),
     shikiConfig: { theme: "github-dark" },
   },
 });
